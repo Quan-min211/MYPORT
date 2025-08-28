@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="../styles/main.alt.css" id="theme-default" />
+    <link rel="stylesheet" href="../styles/main.alt.css" id="theme-alt" disabled />
+  </head>
+  <body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="nav-inner">
+        <div class="brand"><img src="../assets/logo.png" alt="Logo"/> My Portfolio</div>
+        <ul class="nav-links">
+          <li><a href="#hero">Trang chủ</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#skills">Kỹ năng</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+          <li><a href="#submissions" class="pill">Nộp bài</a></li>
+        </ul>
+        </div>
+      </nav>
+      <div class="top-tiles">
+        <a class="tile" href="#about"><span>Giới thiệu</span></a>
+        <a class="tile" href="#skills"><span>Kỹ năng</span></a>
+        <a class="tile" href="#projects"><span>Dự án</span></a>
+      </div>
+    </header>
+
+    
+
+    <main>
+      <section id="hero" class="section hero reveal">
+        <div class="grid two">
+          <div class="card">
+            <p class="muted">PORTFOLIO 2025</p>
+            <h1>Xin chào, tôi là <span class="accent">Your Name</span></h1>
+            <p>Fullstack (Frontend + Supabase). Tôi thiết kế giao diện đẹp, tốc độ cao và dữ liệu an toàn.</p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn">Xem dự án</a>
+              <a href="#submissions" class="btn btn-secondary">Nộp bài</a>
+            </div>
+            <div class="chips" style="margin-top:10px">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JS</span>
+              <span class="chip">Supabase</span>
+            </div>
+          </div>
+          <aside class="card">
+            <h3>Thống kê nhanh</h3>
+            <ul class="bullets">
+              <li>10+ dự án giao diện sản phẩm</li>
+              <li>RLS/RPC cho app multi-tenant</li>
+              <li>Lighthouse ≥ 95, TTFB thấp</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <h2>Giới thiệu</h2>
+        <div class="about-cards">
+          <article class="about-item card">
+            <div class="about-icon">🧩</div>
+            <div class="about-text">
+              <h3>Frontend tinh gọn</h3>
+              <p>Tập trung HTML/CSS/JS thuần, cấu trúc rõ ràng, tận dụng API trình duyệt để tạo trải nghiệm mượt mà.</p>
+            </div>
+          </article>
+          <article class="about-item card">
+            <div class="about-icon">🗃️</div>
+            <div class="about-text">
+              <h3>Supabase chuẩn RLS</h3>
+              <p>Thiết kế bảng, policy RLS, RPC Security Definer; quản lý multi-tenant an toàn.</p>
+            </div>
+          </article>
+          <article class="about-item card">
+            <div class="about-icon">🎯</div>
+            <div class="about-text">
+              <h3>UX trước, tối ưu sau</h3>
+              <p>Ưu tiên dễ dùng, phản hồi nhanh; sau đó tối ưu hiệu năng và accessibility.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <h2>Kỹ năng</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS Grid/Flex</span>
+              <span class="chip">Vanilla JS</span>
+              <span class="chip">Accessibility</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3><img class="logo-inline" src="../assets/backend.svg" alt="Backend"/> Backend</h3>
+            <div class="chips">
+              <span class="chip">Node.js</span>
+              <span class="chip">REST/RPC</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Nginx</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="experience">
+        <h2>Kinh nghiệm</h2>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot">💼</div>
+            <div class="tl-content card">
+              <header>
+                <h3>Frontend Developer · Freeland Studio</h3>
+                <span class="tl-time">06/2023 – 07/2025</span>
+              </header>
+              <ul class="bullets">
+                <li>Xây landing page tốc độ cao, Lighthouse ≥ 95, CLS < 0.1.</li>
+                <li>Tối ưu bundle, lazy-load hình ảnh, preconnect font.</li>
+                <li>Thiết kế hệ thống biến CSS, theme sáng/tối.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot">🧱</div>
+            <div class="tl-content card">
+              <header>
+                <h3>Supabase Builder · Side Projects</h3>
+                <span class="tl-time">2024 – nay</span>
+              </header>
+              <ul class="bullets">
+                <li>Thiết kế RLS/RPC security definer cho app multi-tenant.</li>
+                <li>Realtime channel theo bảng, cập nhật UI tức thì.</li>
+                <li>Auth email/password, magic link, quản lý session phía client.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projects">
+        <h2>Dự án nổi bật</h2>
+        <div class="grid two">
+          <article class="card">
+            <header class="list-header"><h3>Portfolio Multi-tenant</h3><span class="muted">2025</span></header>
+            <p>Form nộp bài công khai, khóa riêng từng user, xem public, realtime cập nhật.</p>
+          </article>
+          <article class="card">
+            <header class="list-header"><h3>UI Components Kit</h3><span class="muted">2024</span></header>
+            <p>Thư viện components thuần HTML/CSS/JS: modal, toast, tabs, accordion, grid.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="submissions" class="section reveal">
+        <div class="list-header">
+          <h2>Danh sách bài nộp</h2>
+          <div style="display:flex; gap:8px;">
+            <button id="openSubmit" class="btn">Nộp bài</button>
+            <button id="refresh" class="btn btn-secondary">Tải lại</button>
+          </div>
+        </div>
+        <div id="submissions-list" class="grid"></div>
+      </section>
+
+      <!-- Modal nộp bài -->
+      <div id="submitModal" class="modal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-content card">
+          <div class="modal-head list-header">
+            <h3>Nộp bài</h3>
+            <button id="closeSubmit" class="btn btn-secondary" data-close>Đóng</button>
+          </div>
+          <form id="submit-form">
+            <div class="field">
+              <label>Liên kết bài làm</label>
+              <input name="url" type="url" placeholder="https://..." required />
+            </div>
+            <div class="field">
+              <label>Tiêu đề</label>
+              <input name="title" type="text" placeholder="Tiêu đề" required />
+            </div>
+            <div class="field">
+              <label>Mô tả</label>
+              <textarea name="description" placeholder="Mô tả ngắn" required></textarea>
+            </div>
+            <div class="field">
+              <label>Khóa nộp bài</label>
+              <input name="submit_key" type="password" placeholder="Nhập khóa riêng" required />
+            </div>
+            <button type="submit" class="btn">Gửi</button>
+            <div id="submit-message" class="message" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand"><img src="../assets/logo.png" alt="Logo"/> My Portfolio</div>
+          <p class="muted">Xây giao diện mượt mà, dữ liệu an toàn.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#hero">Trang chủ</a>
+          <a href="#about">Giới thiệu</a>
+          <a href="#skills">Kỹ năng</a>
+          <a href="#projects">Dự án</a>
+          <a href="#submissions">Nộp bài</a>
+        </nav>
+        <div class="footer-social">
+          <a class="social" href="mailto:you@example.com" aria-label="Email">✉️</a>
+          <a class="social" href="https://github.com/yourname" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+          <span class="muted" style="margin-left:10px">Đang mở cơ hội hợp tác Frontend/Backend. Rất mong được kết nối!</span>
+        </div>
+      </div>
+      <div class="footer-copy">© 2025 Your Name</div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Lên đầu trang">↑</button>
+
+    <script src="../scripts/env.js"></script>
+    <script>
+      // switch theme by adding ?theme=alt
+      const params = new URLSearchParams(location.search)
+      if (params.get('theme') === 'alt') {
+        document.getElementById('theme-default').disabled = true
+        document.getElementById('theme-alt').disabled = false
+      }
+    </script>
+    <script src="../scripts/app.js" type="module"></script>
+  </body>
+  </html>
+
+
