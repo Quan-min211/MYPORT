@@ -11,6 +11,7 @@ COPY public/index.html /usr/share/nginx/html/index.html
 COPY styles/ /usr/share/nginx/html/styles/
 COPY scripts/ /usr/share/nginx/html/scripts/
 COPY assets/ /usr/share/nginx/html/assets/
+COPY webfonts/ /usr/share/nginx/html/webfonts/
 
 # Custom nginx config
 COPY nginx.conf /etc/nginx/nginx.conf

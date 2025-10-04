@@ -1,187 +1,298 @@
 <!doctype html>
 <html lang="vi">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Portfolio</title>
-    <link rel="stylesheet" href="../styles/main.alt.css" id="theme-default" />
-    <link rel="stylesheet" href="../styles/main.alt.css" id="theme-alt" disabled />
-  </head>
-  <body>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-
-    <header class="site-header">
-      <nav class="navbar">
-        <div class="nav-inner">
-        <div class="brand"><img src="../assets/logo.png" alt="Logo"/> My Portfolio</div>
-        <ul class="nav-links">
-          <li><a href="#hero">Trang chủ</a></li>
-          <li><a href="#about">Giới thiệu</a></li>
-          <li><a href="#skills">Kỹ năng</a></li>
-          <li><a href="#contact">Liên hệ</a></li>
-          <li><a href="#submissions" class="pill">Nộp bài</a></li>
-        </ul>
-        </div>
-      </nav>
-      <div class="top-tiles">
-        <a class="tile" href="#about"><span>Giới thiệu</span></a>
-        <a class="tile" href="#skills"><span>Kỹ năng</span></a>
-        <a class="tile" href="#projects"><span>Dự án</span></a>
-      </div>
-    </header>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
 
     
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/fontawesome-all.min.css" />
+    <link rel="stylesheet" href="styles/custom.css" />
+    <noscript><link rel="stylesheet" href="styles/noscript.css" /></noscript>
+  </head>
+  <body class="is-preload">
 
-    <main>
-      <section id="hero" class="section hero reveal">
-        <div class="grid two">
-          <div class="card">
-            <p class="muted">PORTFOLIO 2025</p>
-            <h1>Xin chào, tôi là <span class="accent">Your Name</span></h1>
-            <p>Fullstack (Frontend + Supabase). Tôi thiết kế giao diện đẹp, tốc độ cao và dữ liệu an toàn.</p>
-            <div class="hero-actions">
-              <a href="#projects" class="btn">Xem dự án</a>
-              <a href="#submissions" class="btn btn-secondary">Nộp bài</a>
+    <div id="wrapper" class="fade-in">
+
+      <div id="intro">
+        <h1>My Portfolio</h1>
+        <p>Chào mừng bạn đến với trang portfolio của tôi!</p>
+        <ul class="actions">
+          <li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+        </ul>
+      </div>
+
+      <header id="header">
+        <a href="#intro" class="logo scrolly">Phạm Minh Quân</a>
+      </header>
+
+      <nav id="nav">
+        <ul class="links">
+          <li class="active"><a href="#intro" class="scrolly">Trang chủ</a></li>
+          <li><a href="#about" class="scrolly">Giới thiệu</a></li>
+          <li><a href="#skills" class="scrolly">Kỹ năng</a></li>
+          <li><a href="#experience" class="scrolly">Kinh nghiệm</a></li>
+          <li><a href="#social" class="scrolly">Hoạt động</a></li>
+          <li><a href="#projects" class="scrolly">Dự án</a></li>
+          <li><a href="#submissions" class="scrolly">Bài tập</a></li>
+        </ul>
+        <ul class="icons">
+          <li><a href="mailto:minhquan021105@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+          <li><a href="https://github.com/Quan-min211" target="_blank" rel="noopener" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+        </ul>
+      </nav>
+
+      <div id="main">
+
+        <article class="post featured" id="about">
+          <header class="major">
+            <span class="date">PORTFOLIO 2025</span>
+            <h2><a href="#">Giới thiệu về tôi</a></h2>
+            <p>Đây là những thông tin cá nhân về tôi</p>
+          </header>
+          
+          <a href="#" class="image main"><img src="assets/anh1.jpg" alt="Ảnh giới thiệu" /></a>
+
+          <div class="box alt">
+            <div>
+              <h3><span class="icon solid fa-user-graduate"></span> Sinh viên</h3>
+              <p>
+                <strong>Thuộc khóa:</strong> 23<br />
+                <strong>MSSV:</strong> 23133060<br />
+                <strong>GPA:</strong> 3.2 / 4.0
+              </p>
             </div>
-            <div class="chips" style="margin-top:10px">
-              <span class="chip">HTML</span>
-              <span class="chip">CSS</span>
-              <span class="chip">JS</span>
-              <span class="chip">Supabase</span>
+            <hr />
+            <div>
+              <h3><span class="icon solid fa-heart"></span> Sở thích</h3>
+              <p>Nghe nhạc, đọc sách, xem phim, và chơi game để giải trí và tìm cảm hứng sáng tạo.</p>
+            </div>
+            <hr />
+            <div>
+              <h3><span class="icon solid fa-rocket"></span> Mục tiêu</h3>
+              <p>Trở thành một lập trình viên Data Engineer, xây dựng các hệ thống dữ liệu hiệu quả và ổn định.</p>
             </div>
           </div>
-          <aside class="card">
-            <h3>Thống kê nhanh</h3>
-            <ul class="bullets">
-              <li>10+ dự án giao diện sản phẩm</li>
-              <li>RLS/RPC cho app multi-tenant</li>
-              <li>Lighthouse ≥ 95, TTFB thấp</li>
-            </ul>
-          </aside>
-        </div>
-      </section>
+        </article>
 
-      <section id="about" class="section reveal">
-        <h2>Giới thiệu</h2>
-        <div class="about-cards">
-          <article class="about-item card">
-            <div class="about-icon">🧩</div>
-            <div class="about-text">
-              <h3>Frontend tinh gọn</h3>
-              <p>Tập trung HTML/CSS/JS thuần, cấu trúc rõ ràng, tận dụng API trình duyệt để tạo trải nghiệm mượt mà.</p>
-            </div>
-          </article>
-          <article class="about-item card">
-            <div class="about-icon">🗃️</div>
-            <div class="about-text">
-              <h3>Supabase chuẩn RLS</h3>
-              <p>Thiết kế bảng, policy RLS, RPC Security Definer; quản lý multi-tenant an toàn.</p>
-            </div>
-          </article>
-          <article class="about-item card">
-            <div class="about-icon">🎯</div>
-            <div class="about-text">
-              <h3>UX trước, tối ưu sau</h3>
-              <p>Ưu tiên dễ dùng, phản hồi nhanh; sau đó tối ưu hiệu năng và accessibility.</p>
-            </div>
-          </article>
-        </div>
-      </section>
+        <section class="posts">
+            <article id="skills">
+                <header>
+                    <span class="date">Chuyên môn</span>
+                    <h2><a href="#">Kỹ năng</a></h2>
+                </header>
+                <div class="box">
+                    <h3>Programming Language, Technical skills:</h3>
+                    <p>Fundamental knowledge of data structures, databases, and algorithms, with practical application to real-world projects. Proficiency in: JavaScript (NodeJS), C# (Basic), Python, C/C++, HTML & CSS (TailwindCSS), Figma, Adobe Illustrator.</p>
+                    <h3>Database:</h3>
+                    <p>MySQL, NoSQL (Firebase)</p>
+                    <h3>Source control:</h3>
+                    <p>Git, Github</p>
+                    <hr />
+                    <h3>Soft skills:</h3>
+                    <p>Event hosting, Problem-solving and analytical skills, Effective communication and teamwork skills.</p>
+                    <h3>Language:</h3>
+                    <p>English (Intermediate - 4 skills)</p>
+                </div>
+            </article>
+        </section>
 
-      <section id="skills" class="section reveal">
-        <h2>Kỹ năng</h2>
-        <div class="grid two">
-          <article class="card">
-            <h3>Frontend</h3>
-            <div class="chips">
-              <span class="chip">HTML5</span>
-              <span class="chip">CSS Grid/Flex</span>
-              <span class="chip">Vanilla JS</span>
-              <span class="chip">Accessibility</span>
-            </div>
-          </article>
-          <article class="card">
-            <h3><img class="logo-inline" src="../assets/backend.svg" alt="Backend"/> Backend</h3>
-            <div class="chips">
-              <span class="chip">Node.js</span>
-              <span class="chip">REST/RPC</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">Nginx</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="experience">
-        <h2>Kinh nghiệm</h2>
-        <div class="timeline">
-          <div class="tl-item">
-            <div class="tl-dot">💼</div>
-            <div class="tl-content card">
-              <header>
+        <section class="posts">
+            <article id="experience">
+                <header>
+                <span class="date">Quá trình</span>
+                <h2><a href="#">Kinh nghiệm</a></h2>
+                </header>
+                <div class="box">
                 <h3>Frontend Developer · Freeland Studio</h3>
-                <span class="tl-time">06/2023 – 07/2025</span>
-              </header>
-              <ul class="bullets">
-                <li>Xây landing page tốc độ cao, Lighthouse ≥ 95, CLS < 0.1.</li>
-                <li>Tối ưu bundle, lazy-load hình ảnh, preconnect font.</li>
-                <li>Thiết kế hệ thống biến CSS, theme sáng/tối.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tl-item">
-            <div class="tl-dot">🧱</div>
-            <div class="tl-content card">
-              <header>
+                <p><i>06/2023 – 07/2025</i></p>
+                <ul>
+                    <li>Xây landing page tốc độ cao, Lighthouse ≥ 95, CLS < 0.1.</li>
+                    <li>Tối ưu bundle, lazy-load hình ảnh, preconnect font.</li>
+                    <li>Thiết kế hệ thống biến CSS, theme sáng/tối.</li>
+                </ul>
+                <hr />
                 <h3>Supabase Builder · Side Projects</h3>
-                <span class="tl-time">2024 – nay</span>
-              </header>
-              <ul class="bullets">
-                <li>Thiết kế RLS/RPC security definer cho app multi-tenant.</li>
-                <li>Realtime channel theo bảng, cập nhật UI tức thì.</li>
-                <li>Auth email/password, magic link, quản lý session phía client.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+                <p><i>2024 – nay</i></p>
+                <ul>
+                    <li>Thiết kế RLS/RPC security definer cho app multi-tenant.</li>
+                    <li>Realtime channel theo bảng, cập nhật UI tức thì.</li>
+                    <li>Auth email/password, magic link, quản lý session phía client.</li>
+                </ul>
+                </div>
+            </article>
+        </section>
 
-      <section class="section reveal" id="projects">
-        <h2>Dự án nổi bật</h2>
-        <div class="grid two">
-          <article class="card">
-            <header class="list-header"><h3>Portfolio Multi-tenant</h3><span class="muted">2025</span></header>
-            <p>Form nộp bài công khai, khóa riêng từng user, xem public, realtime cập nhật.</p>
-          </article>
-          <article class="card">
-            <header class="list-header"><h3>UI Components Kit</h3><span class="muted">2024</span></header>
-            <p>Thư viện components thuần HTML/CSS/JS: modal, toast, tabs, accordion, grid.</p>
-          </article>
-        </div>
-      </section>
+        <section class="posts">
+            <article id="social">
+                <header>
+                <span class="date">Cống hiến</span>
+                <h2><a href="#">Hoạt động xã hội</a></h2>
+                </header>
+                <div class="box">
+                <h3>Volunteer | Xuan Tinh Nguyen | Sai Gon (December 2023)</h3>
+                <p>We volunteered to sell snacks,banh trang,... and the profits will be donated to those in need so they can have a warm and joyful Tet holiday. I have tried my best to sell as many products as possible to help those in need, even if it's just a small contribution.</p>
+                <hr />
+                <h3>Volunteer | Trao Gui Yeu Thuong | Dong Nai (January 2024)</h3>
+                <p>We went around the city to provide homeless people with food such as: packed meals, bread, milk, rice, ...</p>
+                </div>
+            </article>
+        </section>
+        
+        <section class="posts">
+            <article id="projects">
+                <header>
+                    <span class="date">Sản phẩm</span>
+                    <h2><a href="#">Dự án nổi bật</a></h2>
+                </header>
+                <div class="box">
+                    <h3>Tet Holiday - 2025 (At Ty)</h3>
+                    <p>
+                        <strong>Team project - Role: Front-end member</strong><br>
+                        <strong>Description:</strong> We created a website where people can send and receive New Year greetings, along with activities such as: receiving lucky money, exploring New Year dishes, counting down to midnight,...<br>
+                        <strong>Responsibilities:</strong> System analysis and design, ReactJS frontend coding and testing, Customize Machine Learning model for project problem, writing Machine Learning RestAPI, Manage team project via Github. Code review (Keep code clean and good for maintaining).<br>
+                        <strong>Technologies used:</strong> Javascript (ReactJS, TensorflowJS), Docker, HTML & CSS (AntDesign, TailwindCSS), Zustand (State management), MySQL, Java, Python (Tensorflow, FastAPI), Git (Github).
+                    </p>
+                    <ul class="actions special">
+                        <li><a href="#" class="button">Project link</a></li>
+                    </ul>
+                    <hr />
+                    <h3>Christmas - 2024</h3>
+                    <p>
+                        <strong>Team project - Role: Front-end member</strong><br>
+                        <strong>Description:</strong> We created a Christmas-themed website where people can visit to write greeting messages for each other or create personalized avatar frames.<br>
+                        <strong>Responsibilities:</strong> System analysis and design, ReactJS frontend coding and testing, Customize Machine Learning model for project problem, writing Machine Learning RestAPI, Manage team project via Github. Code review (Keep code clean and good for maintaining).<br>
+                        <strong>Technologies used:</strong> Javascript (ReactJS, TensorflowJS), Docker, HTML & CSS (AntDesign, TailwindCSS), Zustand (State management), MySQL, Java, Python (Tensorflow, FastAPI), Git (Github).
+                    </p>
+                    <ul class="actions special">
+                        <li><a href="#" class="button">Project link</a></li>
+                    </ul>
+                </div>
+            </article>
+        </section>
 
-      <section id="submissions" class="section reveal">
-        <div class="list-header">
-          <h2>Danh sách bài nộp</h2>
-          <div style="display:flex; gap:8px;">
-            <button id="openSubmit" class="btn">Nộp bài</button>
-            <button id="refresh" class="btn btn-secondary">Tải lại</button>
-          </div>
-        </div>
-        <div id="submissions-list" class="grid"></div>
-      </section>
+        <section class="posts">
+            <article id="submissions">
+                <header>
+                    <span class="date">Quá trình học tập</span>
+                    <h2><a href="#">Danh sách bài tập</a></h2>
+                </header>
+                <div class="posts">
+                    <article>
+                        <header>
+                            <span class="date">19/08</span>
+                            <h3><a href="https://23133060-minhquan.odoo.com" target="_blank" rel="noopener">Bài tập 1</a></h3>
+                        </header>
+                        <a href="https://23133060-minhquan.odoo.com" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">21/08</span>
+                            <h3><a href="https://minhquandeptraioi.andyanh.id.vn/demo/emailList" target="_blank" rel="noopener">Bài tập 2</a></h3>
+                        </header>
+                        <a href="https://minhquandeptraioi.andyanh.id.vn/demo/emailList" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">26/08</span>
+                            <h3><a href="https://minhquan-26-8.andyanh.id.vn/" target="_blank" rel="noopener">Bài tập 3</a></h3>
+                        </header>
+                        <a href="https://minhquan-26-8.andyanh.id.vn/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">29/08</span>
+                            <h3><a href="https://baitapweb28-08.onrender.com/" target="_blank" rel="noopener">Bài tập 4</a></h3>
+                        </header>
+                        <a href="https://baitapweb28-08.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">04/09</span>
+                            <h3><a href="https://chap6-1-udvd.onrender.com/" target="_blank" rel="noopener">Bài tập 6.1 (C6)</a></h3>
+                        </header>
+                        <a href="https://chap6-1-udvd.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">04/09</span>
+                            <h3><a href="https://chap6-2.onrender.com/" target="_blank" rel="noopener">Bài tập 6.2 (C6)</a></h3>
+                        </header>
+                        <a href="https://chap6-2.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">09/09</span>
+                            <h3><a href="https://chap7-nw34.onrender.com/" target="_blank" rel="noopener">Bài tập 7 (C7)</a></h3>
+                        </header>
+                        <a href="https://chap7-nw34.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">05/09</span>
+                            <h3><a href="https://chap8-vj9c.onrender.com/" target="_blank" rel="noopener">Bài tập 8 (C8)</a></h3>
+                        </header>
+                        <a href="https://chap8-vj9c.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">05/09</span>
+                            <h3><a href="https://chap9-1.onrender.com/" target="_blank" rel="noopener">Bài tập 9.1 (C9)</a></h3>
+                        </header>
+                        <a href="https://chap9-1.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">05/09</span>
+                            <h3><a href="https://chap9-2.onrender.com/" target="_blank" rel="noopener">Bài tập 9.2 (C9)</a></h3>
+                        </header>
+                        <a href="https://chap9-2.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                    <article>
+                        <header>
+                            <span class="date">--/--</span>
+                            <h3><a href="https://chap9-ex1-ik59.onrender.com/" target="_blank" rel="noopener">Bài tập 9.ex1</a></h3>
+                        </header>
+                        <a href="https://chap9-ex1-ik59.onrender.com/" target="_blank" rel="noopener" class="button">Mở bài tập</a>
+                    </article>
+                </div>
+            </article>
+        </section>
 
-      <!-- Modal nộp bài -->
-      <div id="submitModal" class="modal" aria-hidden="true" role="dialog">
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-content card">
-          <div class="modal-head list-header">
-            <h3>Nộp bài</h3>
-            <button id="closeSubmit" class="btn btn-secondary" data-close>Đóng</button>
-          </div>
-          <form id="submit-form">
+      </div>
+
+      <footer id="footer">
+        <section class="split contact">
+            <section>
+                <h3>Email</h3>
+                <p><a href="mailto:minhquan021105@gmail.com">minhquan021105@gmail.com</a></p>
+            </section>
+            <section>
+                <h3>Social</h3>
+                <ul class="icons alt">
+                <li><a href="https://github.com/Quan-min211" target="_blank" rel="noopener" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+                </ul>
+            </section>
+        </section>
+      </footer>
+
+      <div id="copyright">
+        <ul><li>&copy; 2025 QUANMINH</li><li>Design: QUANMINH </li></ul>
+      </div>
+
+    </div>
+    
+    <div id="submitModal" class="modal" aria-hidden="true" role="dialog">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-content">
+        <div class="modal-head">
+          <h3>Nộp bài</h3>
+          <button id="closeSubmit" class="button" data-close>Đóng</button>
+        </div>
+        <form id="submit-form">
+          <div class="fields">
             <div class="field">
               <label>Liên kết bài làm</label>
               <input name="url" type="url" placeholder="https://..." required />
@@ -192,55 +303,32 @@
             </div>
             <div class="field">
               <label>Mô tả</label>
-              <textarea name="description" placeholder="Mô tả ngắn" required></textarea>
+              <textarea name="description" placeholder="Mô tả ngắn" rows="3" required></textarea>
             </div>
             <div class="field">
               <label>Khóa nộp bài</label>
               <input name="submit_key" type="password" placeholder="Nhập khóa riêng" required />
             </div>
-            <button type="submit" class="btn">Gửi</button>
-            <div id="submit-message" class="message" aria-live="polite"></div>
-          </form>
-        </div>
+          </div>
+          <ul class="actions">
+            <li><button type="submit" class="button primary">Gửi</button></li>
+          </ul>
+          <div id="submit-message" class="message" aria-live="polite"></div>
+        </form>
       </div>
+    </div>
 
-      
-    </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <div class="brand"><img src="../assets/logo.png" alt="Logo"/> My Portfolio</div>
-          <p class="muted">Xây giao diện mượt mà, dữ liệu an toàn.</p>
-        </div>
-        <nav class="footer-nav">
-          <a href="#hero">Trang chủ</a>
-          <a href="#about">Giới thiệu</a>
-          <a href="#skills">Kỹ năng</a>
-          <a href="#projects">Dự án</a>
-          <a href="#submissions">Nộp bài</a>
-        </nav>
-        <div class="footer-social">
-          <a class="social" href="mailto:you@example.com" aria-label="Email">✉️</a>
-          <a class="social" href="https://github.com/yourname" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
-          <span class="muted" style="margin-left:10px">Đang mở cơ hội hợp tác Frontend/Backend. Rất mong được kết nối!</span>
-        </div>
-      </div>
-      <div class="footer-copy">© 2025 Your Name</div>
-    </footer>
-    <button id="backToTop" class="back-to-top" aria-label="Lên đầu trang">↑</button>
-
-    <script src="../scripts/env.js"></script>
-    <script>
-      // switch theme by adding ?theme=alt
-      const params = new URLSearchParams(location.search)
-      if (params.get('theme') === 'alt') {
-        document.getElementById('theme-default').disabled = true
-        document.getElementById('theme-alt').disabled = false
-      }
-    </script>
-    <script src="../scripts/app.js" type="module"></script>
+    <script src="scripts/jquery.min.js"></script>
+    <script src="scripts/jquery.scrollex.min.js"></script>
+    <script src="scripts/jquery.scrolly.min.js"></script>
+    <script src="scripts/browser.min.js"></script>
+    <script src="scripts/breakpoints.min.js"></script>
+    <script src="scripts/util.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/env.js"></script>
+    <script type="module" src="scripts/supabase.js"></script>
+    <script type="module" src="scripts/app.js"></script>
+    
   </body>
-  </html>
-
-
+</html>
+```eof

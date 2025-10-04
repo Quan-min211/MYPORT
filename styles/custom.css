@@ -1,0 +1,102 @@
+/* Custom CSS for the Submission Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: none;
+}
+.modal[aria-hidden="false"] {
+  display: block;
+}
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 37, 45, 0.5);
+  backdrop-filter: blur(4px);
+}
+.modal-content {
+  position: relative;
+  max-width: 680px;
+  margin: 8vh auto;
+  background-color: #ffffff;
+  padding: 2rem;
+  color: #212931; /* Text color from main theme */
+}
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.modal-head h3 {
+  margin: 0;
+}
+#submit-form .fields {
+  display: flex;
+  flex-wrap: wrap;
+  width: calc(100% + 2rem);
+  margin: -1rem 0 2rem -1rem;
+}
+#submit-form .field {
+  flex-grow: 1;
+  flex-shrink: 1;
+  padding: 1rem 0 0 1rem;
+  width: 100%;
+}
+.message {
+  margin-top: 1rem;
+  min-height: 22px;
+  font-size: 1rem;
+}
+.message[data-type="success"] {
+  color: #1E8449;
+}
+.message[data-type="error"] {
+  color: #C0392B;
+}
+
+/* Bolder border for main sections */
+#main > .posts {
+    display: block; 
+    border-top: solid 4px #eeeeee; 
+}
+#main > .posts > article {
+    width: 100%; 
+    border-left-width: 0; 
+    border-top-width: 0; 
+}
+#main > .posts:first-of-type {
+    border-top: none;
+}
+
+/* Resize and center featured image */
+#main > .post.featured > a.image.main {
+    display: block;
+    max-width: 30% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    margin-bottom: 2rem !important;
+}
+
+/* --- FIX FOR ABOUT SECTION ALIGNMENT --- */
+/* Align icon and title */
+.box.alt .row h3 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.box.alt .row h3 .icon {
+    margin-right: 10px;
+}
+/* Align the columns themselves */
+.box.alt .row > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.box.alt > div {
+    text-align: center !important;
+}
+.box.alt > div p {
+    text-align: center !important;
+}}
